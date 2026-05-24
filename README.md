@@ -1,0 +1,2 @@
+# Blog
+Beagle blog
